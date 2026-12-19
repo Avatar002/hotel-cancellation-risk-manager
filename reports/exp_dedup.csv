@@ -1,0 +1,4 @@
+setting,PR-AUC,ROC-AUC,fit_s,pred_s
+"deduplicated, grouped CV (used)",0.6156±0.0035,0.7936±0.0026,1.4,0.09
+"duplicates kept, grouped CV",0.8242±0.0037,0.8553±0.0030,1.6,0.12
+"duplicates kept, plain stratified CV",0.8424±0.0018,0.8746±0.0019,1.7,0.12

@@ -1,0 +1,27 @@
+column,type
+hotel,categorical
+arrival_date_month,categorical
+meal,categorical
+market_segment,categorical
+distribution_channel,categorical
+reserved_room_type,categorical
+deposit_type,categorical
+agent,categorical
+company,categorical
+customer_type,categorical
+lead_time,numerical
+arrival_date_week_number,numerical
+arrival_date_day_of_month,numerical
+stays_in_weekend_nights,numerical
+stays_in_week_nights,numerical
+adults,numerical
+children,numerical
+babies,numerical
+is_repeated_guest,numerical
+previous_cancellations,numerical
+previous_bookings_not_canceled,numerical
+adr,numerical
+total_guests,engineered numerical
+total_nights,engineered numerical
+weekend_share,engineered numerical
+has_history,engineered numerical

@@ -1,0 +1,64 @@
+{
+  "model": "HistGradientBoosting",
+  "params": {
+    "m__min_samples_leaf": 50,
+    "m__max_leaf_nodes": 63,
+    "m__max_iter": 300,
+    "m__learning_rate": 0.03,
+    "m__l2_regularization": 1
+  },
+  "trained": "2026-12-12",
+  "features": [
+    "hotel",
+    "arrival_date_month",
+    "meal",
+    "market_segment",
+    "distribution_channel",
+    "reserved_room_type",
+    "deposit_type",
+    "agent",
+    "company",
+    "customer_type",
+    "lead_time",
+    "arrival_date_week_number",
+    "arrival_date_day_of_month",
+    "stays_in_weekend_nights",
+    "stays_in_week_nights",
+    "adults",
+    "children",
+    "babies",
+    "is_repeated_guest",
+    "previous_cancellations",
+    "previous_bookings_not_canceled",
+    "adr"
+  ],
+  "engineered": [
+    "total_guests",
+    "total_nights",
+    "weekend_share",
+    "has_history"
+  ],
+  "target": "is_canceled",
+  "threshold": 0.32999999999999996,
+  "calibration_gap": 0.003172467235054745,
+  "cv": {
+    "accuracy": 0.7674361937711679,
+    "precision": 0.6544688960156733,
+    "recall": 0.34109860329372527,
+    "f1": 0.44789163901451706,
+    "roc_auc": 0.7942561099533837,
+    "pr_auc": 0.6168753643840413
+  },
+  "test": {
+    "accuracy": 0.7349800888786288,
+    "precision": 0.5154204904468181,
+    "recall": 0.7141963727329581,
+    "f1": 0.5987416987067459,
+    "roc_auc": 0.7989937928417286,
+    "pr_auc": 0.6262404006398179,
+    "brier": 0.15157655862695718
+  },
+  "rows_raw": 119390,
+  "rows_clean": 86637,
+  "sha256": "7c2ae42a7353905ea136e5c2287f17c92c5435826598bfbb8491c6f0c7b1fc06"
+}

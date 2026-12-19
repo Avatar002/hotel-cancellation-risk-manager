@@ -1,0 +1,15 @@
+__pycache__/
+.venv/
+models/stage_*
+.pytest_cache/
+*.pyc
+node_modules/
+build/
+dist/
+*.exe
+*.obj
+*.o
+*.db
+*.log
+.env
+local.properties

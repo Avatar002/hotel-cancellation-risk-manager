@@ -1,0 +1,15 @@
+,VIF raw numeric inputs,VIF with derived features
+stays_in_week_nights,1.51,1000000000.0
+stays_in_weekend_nights,1.44,1000000000.0
+adr,1.25,1.25
+previous_bookings_not_canceled,1.21,1.21
+previous_cancellations,1.18,1.18
+children,1.15,1000000000.0
+lead_time,1.15,1.15
+adults,1.11,1000000000.0
+arrival_date_week_number,1.03,1.03
+arrival_date_day_of_month,1.01,1.01
+babies,1.0,1000000000.0
+total_nights,,1000000000.0
+total_guests,,1000000000.0
+weekend_share,,3.95

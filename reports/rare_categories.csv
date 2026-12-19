@@ -1,0 +1,11 @@
+column,categories,categories_below_1pct,rows_in_those_categories_pct
+hotel,2,0,0.0
+arrival_date_month,12,0,0.0
+meal,5,2,0.97
+market_segment,8,3,1.05
+distribution_channel,5,2,0.21
+reserved_room_type,9,2,0.69
+deposit_type,3,1,0.12
+agent,334,322,18.42
+company,348,347,5.97
+customer_type,4,1,0.62

@@ -1,0 +1,3 @@
+model,encoding,PR-AUC,ROC-AUC,fit_s,pred_s
+RF,ordinal,0.5994±0.0052,0.7840±0.0048,5.7,0.26
+RF,onehot,0.5881±0.0058,0.7783±0.0040,6.2,0.3

@@ -1,0 +1,3 @@
+setting,CV PR-AUC
+"Logistic Regression, raw skewed features ['previous_cancellations', 'babies', 'adults', 'previous_bookings_not_canceled', 'children', 'stays_in_week_nights', 'lead_time', 'stays_in_weekend_nights']",0.5685±0.0043
+"Logistic Regression, log1p on those features",0.5881±0.0037

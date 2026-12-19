@@ -1,0 +1,3 @@
+setting,PR-AUC,ROC-AUC,fit_s,pred_s
+without country (used),0.6156±0.0035,0.7936±0.0026,1.3,0.09
+with country,0.6978±0.0019,0.8598±0.0026,1.5,0.1

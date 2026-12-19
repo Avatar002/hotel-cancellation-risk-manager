@@ -1,0 +1,4 @@
+model,encoding,PR-AUC,ROC-AUC,fit_s,pred_s
+HGB,ordinal,0.6156±0.0035,0.7936±0.0026,1.4,0.09
+HGB,onehot,0.6146±0.0038,0.7934±0.0023,3.8,0.14
+HGB,native,0.6156±0.0051,0.7946±0.0027,1.3,0.12

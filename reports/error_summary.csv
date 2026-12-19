@@ -1,0 +1,8 @@
+test rows,17327.0
+false positives,3221.0
+false negatives,1371.0
+rows within 0.05 of threshold,1310.0
+error rate near threshold,0.518
+error rate elsewhere,0.244
+false negatives with score below 0.15,548.0
+false positives with score above 0.70,52.0

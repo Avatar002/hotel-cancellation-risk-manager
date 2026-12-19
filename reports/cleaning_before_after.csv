@@ -1,0 +1,11 @@
+metric,before,after
+rows,119390,86637
+exact duplicates,31994,0
+invalid rows removed,,759
+rows after cleaning,119390,86637
+cancellation rate: raw,0.3704,
+cancellation rate: after dedup,,0.2749
+cancellation rate: after cleaning,,0.2768
+agent missing,16340,11958 coded 'None'
+company missing,112593,81467 coded 'None'
+children missing,4,0 (filled with 0)
